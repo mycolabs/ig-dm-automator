@@ -1,0 +1,119 @@
+DM AUTOMATION STARTER KIT - TEMPLATES & MESSAGES
+==================================================
+
+PAYMENT SUCCESS MESSAGE
+🎉 Your Purchase Was Successful!
+Thank you for purchasing the DM Automation Starter Kit!
+You now have instant access to all resources to automate your Instagram DMs and grow your business.
+
+Next Steps:
+- Check your email for the download link
+- Access all 50 DM templates instantly
+- Start using the Flow Builder tool
+- Download the complete PDF guide
+
+Support: +918217463518
+Need help? Contact us on WhatsApp
+Hi! I just purchased the DM Automation Starter Kit and need assistance.
+
+Your payment is secure and protected. All resources are available immediately after purchase.
+
+==================================================
+
+WHATSAPP DELIVERY MESSAGE
+Hey {{name}}! 👋
+
+Thank you for purchasing the DM Automation Starter Kit! 🎉
+
+Your resources are ready:
+
+📥 Download Link: {{downloadLink}}
+
+What's inside:
+✅ 50 Professional DM Templates
+✅ Flow Template Generator Tool
+✅ Complete PDF Guide
+✅ Notion-Style Resources
+
+Start automating your Instagram DMs today and never miss a lead again!
+
+Need help? Just reply to this message - we're here to support you.
+
+Happy automating! 🚀
+
+- Namma Group Buy Team
+
+==================================================
+
+50 DM TEMPLATES BY CATEGORY
+
+LEADS:
+1. Hey {{name}}, thanks for reaching out! I'd love to help you with {{topic}}. Can you tell me more about what you're looking for?
+2. Hi {{name}}! Saw your comment about {{topic}}. I have something that might interest you. Mind if I share?
+3. Hey {{name}}! Thanks for the interest. I've got a quick question - what's your biggest challenge with {{topic}} right now?
+4. Hi {{name}}! I noticed you're interested in {{topic}}. Would you like a free resource that could help?
+5. Hey {{name}}! Quick question - are you currently using any tools for {{topic}}? I might have something better.
+
+FOLLOW-UP:
+6. Hey {{name}}! Just checking in - did you get a chance to check out {{resource}}? Let me know if you have questions!
+7. Hi {{name}}! Wanted to follow up on our conversation. Are you still interested in {{topic}}?
+8. Hey {{name}}! I know you're busy, but I wanted to make sure you saw my last message about {{topic}}. Still interested?
+9. Hi {{name}}! Quick follow-up - did {{solution}} work for you? I'd love to hear your feedback!
+10. Hey {{name}}! It's been a while. How are things going with {{topic}}? Need any help?
+
+SALES:
+11. Hey {{name}}! I saw you're interested in {{product}}. I have a special offer that might interest you - want to hear more?
+12. Hi {{name}}! Thanks for your interest. I'm offering a limited-time discount on {{product}} - interested?
+13. Hey {{name}}! Quick question - would you be interested in a demo of {{product}}? It only takes 10 minutes.
+14. Hi {{name}}! I noticed you checked out {{product}}. I can answer any questions you have - what would you like to know?
+15. Hey {{name}}! I have something that could help with {{problem}}. Want to see how it works?
+
+ENGAGEMENT:
+16. Hey {{name}}! Loved your post about {{topic}}. I totally agree! What's your take on {{related_topic}}?
+17. Hi {{name}}! Your content is amazing! I'd love to collaborate - are you open to partnerships?
+18. Hey {{name}}! Thanks for the follow! I'd love to connect and see how we can help each other.
+19. Hi {{name}}! I really enjoyed your story about {{topic}}. Do you have more content like that?
+20. Hey {{name}}! Your insights on {{topic}} are spot on. Mind if I share this with my audience?
+
+SUPPORT:
+21. Hey {{name}}! I saw you had a question about {{topic}}. Here's a quick answer: {{answer}}. Need more help?
+22. Hi {{name}}! Thanks for reaching out. I've got you covered! Here's what you need to know: {{info}}.
+23. Hey {{name}}! I can help with {{issue}}. Let me walk you through it step by step.
+24. Hi {{name}}! I understand your concern about {{topic}}. Here's how we can fix it: {{solution}}.
+25. Hey {{name}}! No worries about {{issue}}. I've got a solution that should work perfectly for you.
+
+THANK YOU:
+26. Hey {{name}}! Thank you so much for {{action}}! It means a lot. Let me know if you need anything else!
+27. Hi {{name}}! Just wanted to say thanks for being awesome! Your support is everything.
+28. Hey {{name}}! Thank you for {{action}}! I really appreciate it. How can I help you in return?
+29. Hi {{name}}! Thanks a million for {{action}}! You're the best. Let's stay connected!
+30. Hey {{name}}! I can't thank you enough for {{action}}! It made my day. Let me know if you need anything!
+
+EVENTS:
+31. Hey {{name}}! I'm hosting an event about {{topic}} and thought you'd be interested. Want to join?
+32. Hi {{name}}! Quick invite - I'm doing a live session on {{topic}} this week. Interested?
+33. Hey {{name}}! I'm organizing a workshop on {{topic}} and you'd be perfect for it. Want in?
+34. Hi {{name}}! I have an exclusive event coming up about {{topic}}. Would you like an invite?
+35. Hey {{name}}! I'm launching something big related to {{topic}} and wanted you to be the first to know!
+
+CONTENT:
+36. Hey {{name}}! I just published something about {{topic}} that I think you'd love. Want me to send it?
+37. Hi {{name}}! I created a free guide on {{topic}} that could help you. Interested?
+38. Hey {{name}}! I have a resource about {{topic}} that's perfect for you. Should I share it?
+39. Hi {{name}}! I just released new content on {{topic}} and thought of you. Want to check it out?
+40. Hey {{name}}! I've got exclusive content about {{topic}} that I think you'd find valuable. Want access?
+
+NETWORKING:
+41. Hey {{name}}! I'd love to connect and see how we can help each other grow. Open to a quick chat?
+42. Hi {{name}}! I'm building a community around {{topic}} and you'd be a great fit. Interested?
+43. Hey {{name}}! I think we have similar interests. Would you be open to collaborating?
+44. Hi {{name}}! I'm looking to connect with people in {{industry}}. Mind if we chat?
+45. Hey {{name}}! I'd love to learn more about what you do. Can we connect?
+
+FEEDBACK:
+46. Hey {{name}}! I'd love your honest feedback on {{product/service}}. Can you spare 2 minutes?
+47. Hi {{name}}! Quick question - how was your experience with {{product/service}}? I'd love to hear!
+48. Hey {{name}}! I'm always looking to improve. What's one thing you'd change about {{product/service}}?
+49. Hi {{name}}! Your opinion matters! Can you share your thoughts on {{topic}}?
+50. Hey {{name}}! I value your input. What do you think about {{product/service}}? Any suggestions?
+
